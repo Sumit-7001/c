@@ -8,7 +8,7 @@ int main()
     pid_t pid;
     pid_t child_pid = fork();
     pid = fork();
-    if (pid > 0)
+    if (child_pid > 0)
     {
         sleep(10);
     }
